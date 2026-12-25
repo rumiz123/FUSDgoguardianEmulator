@@ -1,6 +1,6 @@
 # GoGuardian Emulator (Built for my district fusd)
 
-this somehow works.
+this somehow works. This is also built for only my district, for others, you would need to change the license key and maybe other stuff.
 
 ## Configing
 1. rename config.json.example to config.json
