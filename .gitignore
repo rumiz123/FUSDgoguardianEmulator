@@ -1,0 +1,4 @@
+goguardian_unpacked/
+session.json
+__pycache__/
+config.json

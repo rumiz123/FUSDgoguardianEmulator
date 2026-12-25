@@ -1,0 +1,126 @@
+{
+  "extensionVersion": "4.1.249",
+  "licenseTag": "cekeijlolpkdhibhnmfnoaikdopejeff",
+  "services": {
+    "ExtensionGateway": "https://prod-ext-gateway.goguardian.com",
+    "Zephyr": "https://prod-zephyr.goguardian.com",
+    "Panther": "https://panther.goguardian.com",
+    "ExtScreenshots": "https://screenshots.goguardian.com",
+    "BeaconGoFullpagePredictor": "https://beacon-fullpage-predictor.goguardian.com",
+    "Inquisition": "https://inquisition.goguardian.com",
+    "Whiteboard": "https://whiteboard.goguardian.com",
+    "GoX3Predictor": "https://prod-go-x3-predictor.goguardian.com",
+    "CountVonCount": "https://countvoncount.goguardian.com",
+    "AIEventsIntakeService": "https://ai-events-intake.goguardian.com",
+    "Pusher": {
+      "host": "ws-goguardian.pusher.com",
+      "appKey": "4e83de4fd19694be0821",
+      "cluster": "goguardian"
+    }
+  },
+  "authRoutes": {
+    "SignIn": "POST /v1/auth/sign-in",
+    "SignInV2": "POST /v2/auth/sign-in",
+    "RefreshSession": "POST /v1/auth/refresh-session",
+    "SignInWithSessionToken": "POST /v1/auth/sign-in-with-session-token",
+    "SignOut": "POST /v1/auth/sign-out",
+    "GetDNSOnPremToken": "POST /v1/auth/dns-on-prem-token"
+  },
+  "deviceIdType": "ChromeEnterprise",
+  "log": {
+    "log": "fuck you nigga",
+    "severity": "info",
+    "fields": {
+      "os": "Chromebook"
+    }
+  },
+  "signInBody": {
+    "licenseTag": "cekeijlolpkdhibhnmfnoaikdopejeff",
+    "deviceId": "2b0e5b1e-1e2a-4b7c-9f3d-6a5c8d9e0f1a",
+    "deviceIdType": "ChromeEnterprise",
+    "identity": {
+      "source": "ChromeIdentity",
+      "email": "your email goes here",
+      "name": "your name goes here",
+      "profileId": "read the docs to get this"
+    },
+    "oauth": {
+      "googleAccessTokenError": "OAuth2 request failed: Service responded with error: 'Service has been disabled for this account.'"
+    }
+  },
+  "zephyr": {
+    "flushIntervalSec": 60,
+    "tabId": 12345,
+    "inSchool": true,
+    "browsing": [
+      {
+        "url": "https://classroom.google.com/",
+        "title": "Classroom",
+        "faviconUrl": "https://ssl.gstatic.com/classroom/favicon.png",
+        "dwellSec": 60
+      },
+      {
+        "url": "https://docs.google.com/document/d/1abc123/edit",
+        "title": "Untitled document - Google Docs",
+        "faviconUrl": "https://ssl.gstatic.com/docs/documents/images/kix-favicon7.ico",
+        "dwellSec": 60
+      },
+      {
+        "url": "https://www.youtube.com/",
+        "title": "YouTube",
+        "faviconUrl": "https://www.youtube.com/favicon.ico",
+        "dwellSec": 60
+      }
+    ],
+    "snapshotDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABQAAAALQCAIAAABAH0oBAAAKjklEQVR42u3BMQEAAADCoPVP7W8GoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA3NUYAAXmXClUAAAAASUVORK5CYII="
+  },
+  "extensionsSync": {
+    "extensions": [
+      {
+        "id": "aapbdbdomjkkjkaonfhkkikfgjllcleb",
+        "name": "Google Translate",
+        "infoJson": "{\"description\": \"View translations easily as you browse the web. By the Google Translate team.\", \"enabled\": true, \"homepageUrl\": \"https://chromewebstore.google.com/detail/aapbdbdomjkkjkaonfhkkikfgjllcleb\", \"hostPermissions\": [], \"icons\": [{\"size\": 16, \"url\": \"chrome://extension-icon/aapbdbdomjkkjkaonfhkkikfgjllcleb/16/0\"}, {\"size\": 19, \"url\": \"chrome://extension-icon/aapbdbdomjkkjkaonfhkkikfgjllcleb/19/0\"}, {\"size\": 32, \"url\": \"chrome://extension-icon/aapbdbdomjkkjkaonfhkkikfgjllcleb/32/0\"}, {\"size\": 38, \"url\": \"chrome://extension-icon/aapbdbdomjkkjkaonfhkkikfgjllcleb/38/0\"}, {\"size\": 48, \"url\": \"chrome://extension-icon/aapbdbdomjkkjkaonfhkkikfgjllcleb/48/0\"}, {\"size\": 128, \"url\": \"chrome://extension-icon/aapbdbdomjkkjkaonfhkkikfgjllcleb/128/0\"}], \"id\": \"aapbdbdomjkkjkaonfhkkikfgjllcleb\", \"installType\": \"admin\", \"isApp\": false, \"mayDisable\": false, \"name\": \"Google Translate\", \"offlineEnabled\": false, \"optionsUrl\": \"chrome-extension://aapbdbdomjkkjkaonfhkkikfgjllcleb/options.html\", \"permissions\": [\"activeTab\", \"contextMenus\", \"offscreen\", \"scripting\", \"storage\"], \"shortName\": \"Google Translate\", \"type\": \"extension\", \"updateUrl\": \"https://clients2.google.com/service/update2/crx\", \"version\": \"2.0.18\", \"versionName\": \"\"}",
+        "isApp": false,
+        "description": "View translations easily as you browse the web. By the Google Translate team.",
+        "homepageUrl": "https://chromewebstore.google.com/detail/aapbdbdomjkkjkaonfhkkikfgjllcleb",
+        "iconUrl": "chrome://extension-icon/aapbdbdomjkkjkaonfhkkikfgjllcleb/128/0"
+      },
+      {
+        "id": "aceopacgaepdcelohobicpffbbejnfac",
+        "name": "Hapara Highlights Extension",
+        "infoJson": "{\"description\": \"Student Extension for Hapara Highlights.\", \"enabled\": true, \"homepageUrl\": \"http://hapara.com/\", \"hostPermissions\": [\"<all_urls>\", \"file:///*\"], \"icons\": [{\"size\": 16, \"url\": \"chrome://extension-icon/aceopacgaepdcelohobicpffbbejnfac/16/0\"}, {\"size\": 48, \"url\": \"chrome://extension-icon/aceopacgaepdcelohobicpffbbejnfac/48/0\"}, {\"size\": 128, \"url\": \"chrome://extension-icon/aceopacgaepdcelohobicpffbbejnfac/128/0\"}], \"id\": \"aceopacgaepdcelohobicpffbbejnfac\", \"installType\": \"admin\", \"isApp\": false, \"mayDisable\": false, \"name\": \"Hapara Highlights Extension\", \"offlineEnabled\": false, \"optionsUrl\": \"\", \"permissions\": [\"activeTab\", \"alarms\", \"gcm\", \"identity\", \"identity.email\", \"idle\", \"notifications\", \"scripting\", \"storage\", \"system.display\", \"tabs\", \"webNavigation\", \"webRequest\", \"webRequestBlocking\"], \"shortName\": \"Hapara Highlights Extension\", \"type\": \"extension\", \"updateUrl\": \"https://extension.hapara.com/extension/updates/school.fusdk12.net\", \"version\": \"6.10.2\", \"versionName\": \"6.10.2 (6238c86)\"}",
+        "isApp": false,
+        "description": "Student Extension for Hapara Highlights.",
+        "homepageUrl": "http://hapara.com/",
+        "iconUrl": "chrome://extension-icon/aceopacgaepdcelohobicpffbbejnfac/128/0"
+      },
+      {
+        "id": "djpknfecbncogekjnjppojlaipeobkmo",
+        "name": "LockDown Browser: AP Classroom Edition",
+        "infoJson": "{\"description\": \"LockDown Browser is a custom browser that locks down the exam environment within specific learning and assessment systems\", \"enabled\": true, \"homepageUrl\": \"https://chromewebstore.google.com/detail/djpknfecbncogekjnjppojlaipeobkmo\", \"hostPermissions\": [\"<all_urls>\", \"http://*/*\", \"https://*/*\"], \"icons\": [{\"size\": 128, \"url\": \"chrome://extension-icon/djpknfecbncogekjnjppojlaipeobkmo/128/0\"}], \"id\": \"djpknfecbncogekjnjppojlaipeobkmo\", \"installType\": \"admin\", \"isApp\": false, \"mayDisable\": false, \"name\": \"LockDown Browser: AP Classroom Edition\", \"offlineEnabled\": false, \"optionsUrl\": \"\", \"permissions\": [\"activeTab\", \"browsingData\", \"clipboardRead\", \"clipboardWrite\", \"contentSettings\", \"cookies\", \"declarativeNetRequestWithHostAccess\", \"history\", \"management\", \"scripting\", \"storage\", \"system.display\", \"tabs\", \"webNavigation\", \"webRequest\"], \"shortName\": \"LockDown Browser: AP Classroom Edition\", \"type\": \"extension\", \"updateUrl\": \"https://clients2.google.com/service/update2/crx\", \"version\": \"0.4.79\", \"versionName\": \"\"}",
+        "isApp": false,
+        "description": "LockDown Browser is a custom browser that locks down the exam environment within specific learning and assessment systems",
+        "homepageUrl": "https://chromewebstore.google.com/detail/djpknfecbncogekjnjppojlaipeobkmo",
+        "iconUrl": "chrome://extension-icon/djpknfecbncogekjnjppojlaipeobkmo/128/0"
+      },
+      {
+        "id": "iomlfggdabcncjhepmeealcplegnmckn",
+        "name": "i-Ready LockDown Browser",
+        "infoJson": "{\"description\": \"LockDown Browser is a custom browser that locks down the exam environment within specific learning and assessment systems\", \"enabled\": true, \"homepageUrl\": \"https://chromewebstore.google.com/detail/iomlfggdabcncjhepmeealcplegnmckn\", \"hostPermissions\": [\"<all_urls>\", \"http://*/*\", \"https://*/*\"], \"icons\": [{\"size\": 128, \"url\": \"chrome://extension-icon/iomlfggdabcncjhepmeealcplegnmckn/128/0\"}], \"id\": \"iomlfggdabcncjhepmeealcplegnmckn\", \"installType\": \"admin\", \"isApp\": false, \"mayDisable\": false, \"name\": \"i-Ready LockDown Browser\", \"offlineEnabled\": false, \"optionsUrl\": \"\", \"permissions\": [\"activeTab\", \"browsingData\", \"clipboardRead\", \"clipboardWrite\", \"contentSettings\", \"cookies\", \"declarativeNetRequestWithHostAccess\", \"history\", \"management\", \"scripting\", \"storage\", \"system.display\", \"tabs\", \"webNavigation\", \"webRequest\"], \"shortName\": \"i-Ready LockDown Browser\", \"type\": \"extension\", \"updateUrl\": \"https://clients2.google.com/service/update2/crx\", \"version\": \"0.4.91\", \"versionName\": \"\"}",
+        "isApp": false,
+        "description": "LockDown Browser is a custom browser that locks down the exam environment within specific learning and assessment systems",
+        "homepageUrl": "https://chromewebstore.google.com/detail/iomlfggdabcncjhepmeealcplegnmckn",
+        "iconUrl": "chrome://extension-icon/iomlfggdabcncjhepmeealcplegnmckn/128/0"
+      },
+      {
+        "id": "goguardianemulatorbyambivalentss",
+        "name": "The GoGuardian Emulator: Real Fucked Industries",
+        "infoJson": "{\"description\": \"The GoGuardian Emulator is a custom emulator that uses Real Fucked Technologies(R) in partnership with Fucked.pw Technologies(R) to emulate GoGuardian Shield.\", \"enabled\": true, \"homepageUrl\": \"fucked.pw\", \"hostPermissions\": [\"<all_urls>\", \"http://*/*\", \"https://*/*\"], \"icons\": [{\"size\": 128, \"url\": \"real_fucked_industries\"}], \"id\": \"goguardianemulatorbyambivalentss\", \"installType\": \"admin\", \"isApp\": false, \"mayDisable\": false, \"name\": \"The GoGuardian Emulator: Real Fucked Industries\", \"offlineEnabled\": false, \"optionsUrl\": \"\", \"permissions\": [\"activeTab\", \"browsingData\", \"clipboardRead\", \"clipboardWrite\", \"contentSettings\", \"cookies\", \"declarativeNetRequestWithHostAccess\", \"history\", \"management\", \"scripting\", \"storage\", \"system.display\", \"tabs\", \"webNavigation\", \"webRequest\"], \"shortName\": \"LockDown Browser: AP Classroom Edition\", \"type\": \"extension\", \"updateUrl\": \"https://clients2.google.com/service/update2/crx\", \"version\": \"999.999.99.9\", \"versionName\": \"\"}",
+        "isApp": false,
+        "description": "The GoGuardian Emulator is a custom emulator that uses Real Fucked Technologies(R) in partnership with Fucked.pw Technologies(R) to emulate GoGuardian Shield.",
+        "homepageUrl": "https://fucked.pw",
+        "iconUrl": "fuckkkkkkkkkkk"
+      }
+    ]
+  }
+}
